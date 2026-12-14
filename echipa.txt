@@ -1,0 +1,5 @@
+Samoil Gheorghe - manager de proiect
+Ana Rusu - designer UX/UI
+Dan Lupu - dezvoltator front-end
+Irina Munteanu - dezvoltatoare back-end
+Victor Sandu - tester
