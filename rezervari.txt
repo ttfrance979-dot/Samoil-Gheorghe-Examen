@@ -1,3 +1,3 @@
-1. Consultarea sălilor libere pentru o dată și un interval orar.
-2. Rezervarea unei săli cu verificarea suprapunerilor.
-3. Anularea rezervării proprii și eliberarea intervalului.
+1. Elevul alege ziua și orele de început și de sfârșit. În listă apar doar sălile libere pe toată durata aleasă.
+2. La confirmare, sistemul verifică din nou dacă sala este liberă. Dacă altcineva a rezervat-o între timp, elevul poate alege altă sală.
+3. Elevul își poate anula rezervarea. Intervalul eliberat apare din nou în calendar.
